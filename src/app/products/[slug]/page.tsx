@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/Container";
-import { getCourseDetail } from "@/lib/data/courseDetail";
+import { getCourseDetail, getAllCourseSlugs } from "@/lib/data/courseDetail";
 
 import { ProductHero } from "./_components/ProductHero";
 import { TabNavigation } from "./_components/TabNavigation";
 import { ClassIntro } from "./_components/ClassIntro";
 import { Curriculum } from "./_components/Curriculum";
 import { CreatorProfile } from "./_components/CreatorProfile";
-import { RequiredTools } from "./_components/RequiredTools";
 import { RelatedCourses } from "./_components/RelatedCourses";
 import { Reviews } from "./_components/Reviews";
 import { NoticeSection } from "./_components/NoticeSection";
@@ -17,6 +16,11 @@ import { TrackCourseView } from "./_components/TrackCourseView";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+/** 등록된 slug 전부 빌드 시 정적 생성 */
+export function generateStaticParams() {
+  return getAllCourseSlugs().map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {

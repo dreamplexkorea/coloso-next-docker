@@ -51,3 +51,9 @@ CHANGELOG.md
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 원본 사진 폴더 (웹용 webp 는 public/images/products 에 커밋)
+/26'초등학교 카탈로그 사진/
+/중학교 사진/
+*.heic
+*.HEIC

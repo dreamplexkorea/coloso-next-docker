@@ -1,0 +1,387 @@
+[
+  {
+    "source": "/products/tshirt-silkscreen",
+    "destination": "/products/elem-tshirt-silkscreen",
+    "permanent": true
+  },
+  {
+    "source": "/products/slipper-design",
+    "destination": "/products/elem-slipper-design",
+    "permanent": true
+  },
+  {
+    "source": "/products/pottery-plate",
+    "destination": "/products/elem-pottery-plate",
+    "permanent": true
+  },
+  {
+    "source": "/products/custom-stamp",
+    "destination": "/products/elem-custom-stamp",
+    "permanent": true
+  },
+  {
+    "source": "/products/custom-cup",
+    "destination": "/products/elem-custom-mug",
+    "permanent": true
+  },
+  {
+    "source": "/products/sugar-craft",
+    "destination": "/products/elem-sugar-craft",
+    "permanent": true
+  },
+  {
+    "source": "/products/food-artist",
+    "destination": "/products/elem-food-artist",
+    "permanent": true
+  },
+  {
+    "source": "/products/elem-3dprint",
+    "destination": "/products/elem-3d-pen-artist",
+    "permanent": true
+  },
+  {
+    "source": "/products/elem-patissier",
+    "destination": "/products/elem-bottle-cake",
+    "permanent": true
+  },
+  {
+    "source": "/products/elem-scientist",
+    "destination": "/products/elem-smart-ai",
+    "permanent": true
+  },
+  {
+    "source": "/products/hologram-expert",
+    "destination": "/products/elem-hologram",
+    "permanent": true
+  },
+  {
+    "source": "/products/3d-pen-artist",
+    "destination": "/products/mid-3d-pen-artist",
+    "permanent": true
+  },
+  {
+    "source": "/products/3d-printing",
+    "destination": "/products/mid-3d-pen-artist",
+    "permanent": true
+  },
+  {
+    "source": "/products/future-school-2050",
+    "destination": "/products/mid-ai-future-school",
+    "permanent": true
+  },
+  {
+    "source": "/products/iot-developer",
+    "destination": "/products/mid-iot-developer",
+    "permanent": true
+  },
+  {
+    "source": "/products/nft-creator",
+    "destination": "/products/mid-nft-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/architect",
+    "destination": "/products/mid-architect",
+    "permanent": true
+  },
+  {
+    "source": "/products/ad-creator",
+    "destination": "/products/mid-ad-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/jewelry-silver-ring",
+    "destination": "/products/mid-silver-ring",
+    "permanent": true
+  },
+  {
+    "source": "/products/hercules-entrepreneurship",
+    "destination": "/products/mid-entrepreneurship",
+    "permanent": true
+  },
+  {
+    "source": "/products/startup-ceo",
+    "destination": "/products/mid-entrepreneurship",
+    "permanent": true
+  },
+  {
+    "source": "/products/high-startup",
+    "destination": "/products/mid-entrepreneurship",
+    "permanent": true
+  },
+  {
+    "source": "/products/nail-artist",
+    "destination": "/products/mid-nail-artist",
+    "permanent": true
+  },
+  {
+    "source": "/products/drone-pilot",
+    "destination": "/products/mid-drone",
+    "permanent": true
+  },
+  {
+    "source": "/products/resin-art",
+    "destination": "/products/mid-resin-art",
+    "permanent": true
+  },
+  {
+    "source": "/products/robot-engineer",
+    "destination": "/products/mid-robot",
+    "permanent": true
+  },
+  {
+    "source": "/products/magician-career-experience",
+    "destination": "/products/mid-magician",
+    "permanent": true
+  },
+  {
+    "source": "/products/beauty-artist",
+    "destination": "/products/mid-beauty",
+    "permanent": true
+  },
+  {
+    "source": "/products/metaverse-creator",
+    "destination": "/products/mid-metaverse-space-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/vr-developer",
+    "destination": "/products/mid-metaverse-space-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/metaverse-job-creator",
+    "destination": "/products/mid-metaverse-job-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/hercules-metaverse",
+    "destination": "/products/mid-metaverse-job-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/woodwork-designer",
+    "destination": "/products/mid-woodwork-designer",
+    "permanent": true
+  },
+  {
+    "source": "/products/stage-actor",
+    "destination": "/products/mid-stage-actor",
+    "permanent": true
+  },
+  {
+    "source": "/products/musical-actor",
+    "destination": "/products/mid-musical-actor",
+    "permanent": true
+  },
+  {
+    "source": "/products/barista-experience",
+    "destination": "/products/mid-barista",
+    "permanent": true
+  },
+  {
+    "source": "/products/forensic-science",
+    "destination": "/products/mid-forensic",
+    "permanent": true
+  },
+  {
+    "source": "/products/forensic-psychologist",
+    "destination": "/products/mid-forensic",
+    "permanent": true
+  },
+  {
+    "source": "/products/high-profiler",
+    "destination": "/products/mid-forensic",
+    "permanent": true
+  },
+  {
+    "source": "/products/vocalist",
+    "destination": "/products/mid-vocalist",
+    "permanent": true
+  },
+  {
+    "source": "/products/soap-maker",
+    "destination": "/products/mid-soap-maker",
+    "permanent": true
+  },
+  {
+    "source": "/products/data-scientist",
+    "destination": "/products/mid-data-scientist",
+    "permanent": true
+  },
+  {
+    "source": "/products/biotech-scientist",
+    "destination": "/products/mid-biotech",
+    "permanent": true
+  },
+  {
+    "source": "/products/high-biotech",
+    "destination": "/products/mid-biotech",
+    "permanent": true
+  },
+  {
+    "source": "/products/plaster-diffuser",
+    "destination": "/products/mid-plaster-diffuser",
+    "permanent": true
+  },
+  {
+    "source": "/products/chocolatier",
+    "destination": "/products/mid-chocolatier",
+    "permanent": true
+  },
+  {
+    "source": "/products/ai-creator",
+    "destination": "/products/mid-ai",
+    "permanent": true
+  },
+  {
+    "source": "/products/ai-programming",
+    "destination": "/products/mid-ai",
+    "permanent": true
+  },
+  {
+    "source": "/products/giants-shoulder-ai-literacy",
+    "destination": "/products/mid-ai",
+    "permanent": true
+  },
+  {
+    "source": "/products/smartfarm-developer",
+    "destination": "/products/mid-smartfarm",
+    "permanent": true
+  },
+  {
+    "source": "/products/flight-crew",
+    "destination": "/products/mid-flight-crew",
+    "permanent": true
+  },
+  {
+    "source": "/products/aroma-therapist",
+    "destination": "/products/mid-aroma-therapist",
+    "permanent": true
+  },
+  {
+    "source": "/products/choreographer",
+    "destination": "/products/mid-choreographer",
+    "permanent": true
+  },
+  {
+    "source": "/products/travel-designer",
+    "destination": "/products/mid-travel-designer",
+    "permanent": true
+  },
+  {
+    "source": "/products/youtube-creator",
+    "destination": "/products/mid-youtube",
+    "permanent": true
+  },
+  {
+    "source": "/products/film-maker",
+    "destination": "/products/mid-film-maker",
+    "permanent": true
+  },
+  {
+    "source": "/products/wire-art",
+    "destination": "/products/mid-wire-art",
+    "permanent": true
+  },
+  {
+    "source": "/products/terrarium-gardening",
+    "destination": "/products/mid-ceramic-garden",
+    "permanent": true
+  },
+  {
+    "source": "/products/topiary",
+    "destination": "/products/mid-topiary",
+    "permanent": true
+  },
+  {
+    "source": "/products/garden-therapist",
+    "destination": "/products/mid-garden-therapist",
+    "permanent": true
+  },
+  {
+    "source": "/products/webdrama-creator",
+    "destination": "/products/mid-webdrama-creator",
+    "permanent": true
+  },
+  {
+    "source": "/products/webtoon-artist",
+    "destination": "/products/mid-webtoon",
+    "permanent": true
+  },
+  {
+    "source": "/products/image-consultant",
+    "destination": "/products/mid-image-consultant",
+    "permanent": true
+  },
+  {
+    "source": "/products/interior-designer",
+    "destination": "/products/mid-interior-designer",
+    "permanent": true
+  },
+  {
+    "source": "/products/autonomous-driving",
+    "destination": "/products/mid-autonomous-driving",
+    "permanent": true
+  },
+  {
+    "source": "/products/patissier",
+    "destination": "/products/mid-patissier",
+    "permanent": true
+  },
+  {
+    "source": "/products/perfumer",
+    "destination": "/products/mid-perfumer",
+    "permanent": true
+  },
+  {
+    "source": "/products/special-makeup",
+    "destination": "/products/mid-special-makeup",
+    "permanent": true
+  },
+  {
+    "source": "/products/patissier-popsicle-cake",
+    "destination": "/products/mid-popsicle-cake",
+    "permanent": true
+  },
+  {
+    "source": "/products/fashion-designer",
+    "destination": "/products/mid-fashion-designer",
+    "permanent": true
+  },
+  {
+    "source": "/products/high-fashion",
+    "destination": "/products/mid-fashion-designer",
+    "permanent": true
+  },
+  {
+    "source": "/products/photographer",
+    "destination": "/products/mid-photographer",
+    "permanent": true
+  },
+  {
+    "source": "/products/florist",
+    "destination": "/products/mid-florist",
+    "permanent": true
+  },
+  {
+    "source": "/products/hair-designer",
+    "destination": "/products/mid-hair-designer",
+    "permanent": true
+  },
+  {
+    "source": "/products/healthcare-trainer",
+    "destination": "/products/mid-healthcare",
+    "permanent": true
+  },
+  {
+    "source": "/products/wagashi-artist",
+    "destination": "/products/mid-wagashi-artist",
+    "permanent": true
+  },
+  {
+    "source": "/products/cosmetic-engineer",
+    "destination": "/products/mid-cosmetic-engineer",
+    "permanent": true
+  }
+]

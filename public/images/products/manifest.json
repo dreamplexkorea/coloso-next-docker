@@ -1,0 +1,2119 @@
+{
+  "elem-makeup-artist": {
+    "hero": "/images/products/elem-makeup-artist/hero.webp",
+    "card": "/images/products/elem-makeup-artist/card.webp",
+    "intro": [
+      "/images/products/elem-makeup-artist/intro-1.webp",
+      "/images/products/elem-makeup-artist/intro-2.webp",
+      "/images/products/elem-makeup-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-makeup-artist/curriculum-1-1.webp",
+        "/images/products/elem-makeup-artist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-makeup-artist/curriculum-2-1.webp",
+        "/images/products/elem-makeup-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 1
+  },
+  "elem-fashion-designer": {
+    "hero": "/images/products/elem-fashion-designer/hero.webp",
+    "card": "/images/products/elem-fashion-designer/card.webp",
+    "intro": [
+      "/images/products/elem-fashion-designer/intro-1.webp",
+      "/images/products/elem-fashion-designer/intro-2.webp",
+      "/images/products/elem-fashion-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-fashion-designer/curriculum-1-1.webp",
+        "/images/products/elem-fashion-designer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-fashion-designer/curriculum-2-1.webp",
+        "/images/products/elem-fashion-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-tshirt-silkscreen": {
+    "hero": "/images/products/elem-tshirt-silkscreen/hero.webp",
+    "card": "/images/products/elem-tshirt-silkscreen/card.webp",
+    "intro": [
+      "/images/products/elem-tshirt-silkscreen/intro-1.webp",
+      "/images/products/elem-tshirt-silkscreen/intro-2.webp",
+      "/images/products/elem-tshirt-silkscreen/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-tshirt-silkscreen/curriculum-1-1.webp",
+        "/images/products/elem-tshirt-silkscreen/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-tshirt-silkscreen/curriculum-2-1.webp",
+        "/images/products/elem-tshirt-silkscreen/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-metaverse-creator": {
+    "hero": "/images/products/elem-metaverse-creator/hero.webp",
+    "card": "/images/products/elem-metaverse-creator/card.webp",
+    "intro": [
+      "/images/products/elem-metaverse-creator/intro-1.webp",
+      "/images/products/elem-metaverse-creator/intro-2.webp",
+      "/images/products/elem-metaverse-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-metaverse-creator/curriculum-1-1.webp",
+        "/images/products/elem-metaverse-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-metaverse-creator/curriculum-2-1.webp",
+        "/images/products/elem-metaverse-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-wire-art": {
+    "hero": "/images/products/elem-wire-art/hero.webp",
+    "card": "/images/products/elem-wire-art/card.webp",
+    "intro": [
+      "/images/products/elem-wire-art/intro-1.webp",
+      "/images/products/elem-wire-art/intro-2.webp",
+      "/images/products/elem-wire-art/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-wire-art/curriculum-1-1.webp",
+        "/images/products/elem-wire-art/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-wire-art/curriculum-2-1.webp",
+        "/images/products/elem-wire-art/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-aroma-therapist": {
+    "hero": "/images/products/elem-aroma-therapist/hero.webp",
+    "card": "/images/products/elem-aroma-therapist/card.webp",
+    "intro": [
+      "/images/products/elem-aroma-therapist/intro-1.webp",
+      "/images/products/elem-aroma-therapist/intro-2.webp",
+      "/images/products/elem-aroma-therapist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-aroma-therapist/curriculum-1-1.webp",
+        "/images/products/elem-aroma-therapist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-aroma-therapist/curriculum-2-1.webp",
+        "/images/products/elem-aroma-therapist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-resin-art": {
+    "hero": "/images/products/elem-resin-art/hero.webp",
+    "card": "/images/products/elem-resin-art/card.webp",
+    "intro": [
+      "/images/products/elem-resin-art/intro-1.webp",
+      "/images/products/elem-resin-art/intro-2.webp",
+      "/images/products/elem-resin-art/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-resin-art/curriculum-1-1.webp",
+        "/images/products/elem-resin-art/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-resin-art/curriculum-2-1.webp",
+        "/images/products/elem-resin-art/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-slipper-design": {
+    "hero": "/images/products/elem-slipper-design/hero.webp",
+    "card": "/images/products/elem-slipper-design/card.webp",
+    "intro": [
+      "/images/products/elem-slipper-design/intro-1.webp",
+      "/images/products/elem-slipper-design/intro-2.webp",
+      "/images/products/elem-slipper-design/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-slipper-design/curriculum-1-1.webp",
+        "/images/products/elem-slipper-design/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-slipper-design/curriculum-2-1.webp",
+        "/images/products/elem-slipper-design/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-silver-ring": {
+    "hero": "/images/products/elem-silver-ring/hero.webp",
+    "card": "/images/products/elem-silver-ring/card.webp",
+    "intro": [
+      "/images/products/elem-silver-ring/intro-1.webp",
+      "/images/products/elem-silver-ring/intro-2.webp",
+      "/images/products/elem-silver-ring/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-silver-ring/curriculum-1-1.webp",
+        "/images/products/elem-silver-ring/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-silver-ring/curriculum-2-1.webp",
+        "/images/products/elem-silver-ring/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-pottery-plate": {
+    "hero": "/images/products/elem-pottery-plate/hero.webp",
+    "card": "/images/products/elem-pottery-plate/card.webp",
+    "intro": [
+      "/images/products/elem-pottery-plate/intro-1.webp",
+      "/images/products/elem-pottery-plate/intro-2.webp",
+      "/images/products/elem-pottery-plate/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-pottery-plate/curriculum-1-1.webp",
+        "/images/products/elem-pottery-plate/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-pottery-plate/curriculum-2-1.webp",
+        "/images/products/elem-pottery-plate/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-custom-stamp": {
+    "hero": "/images/products/elem-custom-stamp/hero.webp",
+    "card": "/images/products/elem-custom-stamp/card.webp",
+    "intro": [
+      "/images/products/elem-custom-stamp/intro-1.webp",
+      "/images/products/elem-custom-stamp/intro-2.webp",
+      "/images/products/elem-custom-stamp/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-custom-stamp/curriculum-1-1.webp",
+        "/images/products/elem-custom-stamp/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-custom-stamp/curriculum-2-1.webp",
+        "/images/products/elem-custom-stamp/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-popsicle-cake": {
+    "hero": "/images/products/elem-popsicle-cake/hero.webp",
+    "card": "/images/products/elem-popsicle-cake/card.webp",
+    "intro": [
+      "/images/products/elem-popsicle-cake/intro-1.webp",
+      "/images/products/elem-popsicle-cake/intro-2.webp",
+      "/images/products/elem-popsicle-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-popsicle-cake/curriculum-1-1.webp",
+        "/images/products/elem-popsicle-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-popsicle-cake/curriculum-2-1.webp",
+        "/images/products/elem-popsicle-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-custom-mug": {
+    "hero": "/images/products/elem-custom-mug/hero.webp",
+    "card": "/images/products/elem-custom-mug/card.webp",
+    "intro": [
+      "/images/products/elem-custom-mug/intro-1.webp",
+      "/images/products/elem-custom-mug/intro-2.webp",
+      "/images/products/elem-custom-mug/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-custom-mug/curriculum-1-1.webp",
+        "/images/products/elem-custom-mug/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-custom-mug/curriculum-2-1.webp",
+        "/images/products/elem-custom-mug/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-beads-jewelry": {
+    "hero": "/images/products/elem-beads-jewelry/hero.webp",
+    "card": "/images/products/elem-beads-jewelry/card.webp",
+    "intro": [
+      "/images/products/elem-beads-jewelry/intro-1.webp",
+      "/images/products/elem-beads-jewelry/intro-2.webp",
+      "/images/products/elem-beads-jewelry/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-beads-jewelry/curriculum-1-1.webp",
+        "/images/products/elem-beads-jewelry/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-beads-jewelry/curriculum-2-1.webp",
+        "/images/products/elem-beads-jewelry/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-chocolatier": {
+    "hero": "/images/products/elem-chocolatier/hero.webp",
+    "card": "/images/products/elem-chocolatier/card.webp",
+    "intro": [
+      "/images/products/elem-chocolatier/intro-1.webp",
+      "/images/products/elem-chocolatier/intro-2.webp",
+      "/images/products/elem-chocolatier/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-chocolatier/curriculum-1-1.webp",
+        "/images/products/elem-chocolatier/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-chocolatier/curriculum-2-1.webp",
+        "/images/products/elem-chocolatier/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-woodwork-designer": {
+    "hero": "/images/products/elem-woodwork-designer/hero.webp",
+    "card": "/images/products/elem-woodwork-designer/card.webp",
+    "intro": [
+      "/images/products/elem-woodwork-designer/intro-1.webp",
+      "/images/products/elem-woodwork-designer/intro-2.webp",
+      "/images/products/elem-woodwork-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-woodwork-designer/curriculum-1-1.webp",
+        "/images/products/elem-woodwork-designer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-woodwork-designer/curriculum-2-1.webp",
+        "/images/products/elem-woodwork-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-forensic-science": {
+    "hero": "/images/products/elem-forensic-science/hero.webp",
+    "card": "/images/products/elem-forensic-science/card.webp",
+    "intro": [
+      "/images/products/elem-forensic-science/intro-1.webp",
+      "/images/products/elem-forensic-science/intro-2.webp",
+      "/images/products/elem-forensic-science/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-forensic-science/curriculum-1-1.webp",
+        "/images/products/elem-forensic-science/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-forensic-science/curriculum-2-1.webp",
+        "/images/products/elem-forensic-science/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-wagashi-artist": {
+    "hero": "/images/products/elem-wagashi-artist/hero.webp",
+    "card": "/images/products/elem-wagashi-artist/card.webp",
+    "intro": [
+      "/images/products/elem-wagashi-artist/intro-1.webp",
+      "/images/products/elem-wagashi-artist/intro-2.webp",
+      "/images/products/elem-wagashi-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-wagashi-artist/curriculum-1-1.webp",
+        "/images/products/elem-wagashi-artist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-wagashi-artist/curriculum-2-1.webp",
+        "/images/products/elem-wagashi-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-sugar-craft": {
+    "hero": "/images/products/elem-sugar-craft/hero.webp",
+    "card": "/images/products/elem-sugar-craft/card.webp",
+    "intro": [
+      "/images/products/elem-sugar-craft/intro-1.webp",
+      "/images/products/elem-sugar-craft/intro-2.webp",
+      "/images/products/elem-sugar-craft/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-sugar-craft/curriculum-1-1.webp",
+        "/images/products/elem-sugar-craft/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-sugar-craft/curriculum-2-1.webp",
+        "/images/products/elem-sugar-craft/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-food-artist": {
+    "hero": "/images/products/elem-food-artist/hero.webp",
+    "card": "/images/products/elem-food-artist/card.webp",
+    "intro": [
+      "/images/products/elem-food-artist/intro-1.webp",
+      "/images/products/elem-food-artist/intro-2.webp",
+      "/images/products/elem-food-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-food-artist/curriculum-1-1.webp",
+        "/images/products/elem-food-artist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-food-artist/curriculum-2-1.webp",
+        "/images/products/elem-food-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-dubai-cookie": {
+    "hero": "/images/products/elem-dubai-cookie/hero.webp",
+    "card": "/images/products/elem-dubai-cookie/card.webp",
+    "intro": [
+      "/images/products/elem-dubai-cookie/intro-1.webp",
+      "/images/products/elem-dubai-cookie/intro-2.webp",
+      "/images/products/elem-dubai-cookie/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-dubai-cookie/curriculum-1-1.webp",
+        "/images/products/elem-dubai-cookie/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-dubai-cookie/curriculum-2-1.webp",
+        "/images/products/elem-dubai-cookie/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-barista": {
+    "hero": "/images/products/elem-barista/hero.webp",
+    "card": "/images/products/elem-barista/card.webp",
+    "intro": [
+      "/images/products/elem-barista/intro-1.webp",
+      "/images/products/elem-barista/intro-2.webp",
+      "/images/products/elem-barista/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-barista/curriculum-1-1.webp",
+        "/images/products/elem-barista/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-barista/curriculum-2-1.webp",
+        "/images/products/elem-barista/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-cookie-cake": {
+    "hero": "/images/products/elem-cookie-cake/hero.webp",
+    "card": "/images/products/elem-cookie-cake/card.webp",
+    "intro": [
+      "/images/products/elem-cookie-cake/intro-1.webp",
+      "/images/products/elem-cookie-cake/intro-2.webp",
+      "/images/products/elem-cookie-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-cookie-cake/curriculum-1-1.webp",
+        "/images/products/elem-cookie-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-cookie-cake/curriculum-2-1.webp",
+        "/images/products/elem-cookie-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-dino-egg-cookie": {
+    "hero": "/images/products/elem-dino-egg-cookie/hero.webp",
+    "card": "/images/products/elem-dino-egg-cookie/card.webp",
+    "intro": [
+      "/images/products/elem-dino-egg-cookie/intro-1.webp",
+      "/images/products/elem-dino-egg-cookie/intro-2.webp",
+      "/images/products/elem-dino-egg-cookie/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-dino-egg-cookie/curriculum-1-1.webp",
+        "/images/products/elem-dino-egg-cookie/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-dino-egg-cookie/curriculum-2-1.webp",
+        "/images/products/elem-dino-egg-cookie/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-curd-jam": {
+    "hero": "/images/products/elem-curd-jam/hero.webp",
+    "card": "/images/products/elem-curd-jam/card.webp",
+    "intro": [
+      "/images/products/elem-curd-jam/intro-1.webp",
+      "/images/products/elem-curd-jam/intro-2.webp",
+      "/images/products/elem-curd-jam/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-curd-jam/curriculum-1-1.webp",
+        "/images/products/elem-curd-jam/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-curd-jam/curriculum-2-1.webp",
+        "/images/products/elem-curd-jam/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-pudding": {
+    "hero": "/images/products/elem-pudding/hero.webp",
+    "card": "/images/products/elem-pudding/card.webp",
+    "intro": [
+      "/images/products/elem-pudding/intro-1.webp",
+      "/images/products/elem-pudding/intro-2.webp",
+      "/images/products/elem-pudding/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-pudding/curriculum-1-1.webp",
+        "/images/products/elem-pudding/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-pudding/curriculum-2-1.webp",
+        "/images/products/elem-pudding/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-muffin-cake": {
+    "hero": "/images/products/elem-muffin-cake/hero.webp",
+    "card": "/images/products/elem-muffin-cake/card.webp",
+    "intro": [
+      "/images/products/elem-muffin-cake/intro-1.webp",
+      "/images/products/elem-muffin-cake/intro-2.webp",
+      "/images/products/elem-muffin-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-muffin-cake/curriculum-1-1.webp",
+        "/images/products/elem-muffin-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-muffin-cake/curriculum-2-1.webp",
+        "/images/products/elem-muffin-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-3d-pen-artist": {
+    "hero": "/images/products/elem-3d-pen-artist/hero.webp",
+    "card": "/images/products/elem-3d-pen-artist/card.webp",
+    "intro": [
+      "/images/products/elem-3d-pen-artist/intro-1.webp",
+      "/images/products/elem-3d-pen-artist/intro-2.webp",
+      "/images/products/elem-3d-pen-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-3d-pen-artist/curriculum-1-1.webp",
+        "/images/products/elem-3d-pen-artist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-3d-pen-artist/curriculum-2-1.webp",
+        "/images/products/elem-3d-pen-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-bottle-cake": {
+    "hero": "/images/products/elem-bottle-cake/hero.webp",
+    "card": "/images/products/elem-bottle-cake/card.webp",
+    "intro": [
+      "/images/products/elem-bottle-cake/intro-1.webp",
+      "/images/products/elem-bottle-cake/intro-2.webp",
+      "/images/products/elem-bottle-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-bottle-cake/curriculum-1-1.webp",
+        "/images/products/elem-bottle-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-bottle-cake/curriculum-2-1.webp",
+        "/images/products/elem-bottle-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-plaster-diffuser": {
+    "hero": "/images/products/elem-plaster-diffuser/hero.webp",
+    "card": "/images/products/elem-plaster-diffuser/card.webp",
+    "intro": [
+      "/images/products/elem-plaster-diffuser/intro-1.webp",
+      "/images/products/elem-plaster-diffuser/intro-2.webp",
+      "/images/products/elem-plaster-diffuser/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-plaster-diffuser/curriculum-1-1.webp",
+        "/images/products/elem-plaster-diffuser/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-plaster-diffuser/curriculum-2-1.webp",
+        "/images/products/elem-plaster-diffuser/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-drone": {
+    "hero": "/images/products/elem-drone/hero.webp",
+    "card": "/images/products/elem-drone/card.webp",
+    "intro": [
+      "/images/products/elem-drone/intro-1.webp",
+      "/images/products/elem-drone/intro-2.webp",
+      "/images/products/elem-drone/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-drone/curriculum-1-1.webp",
+        "/images/products/elem-drone/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-drone/curriculum-2-1.webp",
+        "/images/products/elem-drone/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-smart-ai": {
+    "hero": "/images/products/elem-smart-ai/hero.webp",
+    "card": "/images/products/elem-smart-ai/card.webp",
+    "intro": [
+      "/images/products/elem-smart-ai/intro-1.webp",
+      "/images/products/elem-smart-ai/intro-2.webp",
+      "/images/products/elem-smart-ai/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-smart-ai/curriculum-1-1.webp",
+        "/images/products/elem-smart-ai/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-smart-ai/curriculum-2-1.webp",
+        "/images/products/elem-smart-ai/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-glass-cup": {
+    "hero": "/images/products/elem-glass-cup/hero.webp",
+    "card": "/images/products/elem-glass-cup/card.webp",
+    "intro": [
+      "/images/products/elem-glass-cup/intro-1.webp",
+      "/images/products/elem-glass-cup/intro-2.webp",
+      "/images/products/elem-glass-cup/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-glass-cup/curriculum-1-1.webp",
+        "/images/products/elem-glass-cup/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-glass-cup/curriculum-2-1.webp",
+        "/images/products/elem-glass-cup/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-nft-creator": {
+    "hero": "/images/products/elem-nft-creator/hero.webp",
+    "card": "/images/products/elem-nft-creator/card.webp",
+    "intro": [
+      "/images/products/elem-nft-creator/intro-1.webp",
+      "/images/products/elem-nft-creator/intro-2.webp",
+      "/images/products/elem-nft-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-nft-creator/curriculum-1-1.webp",
+        "/images/products/elem-nft-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-nft-creator/curriculum-2-1.webp",
+        "/images/products/elem-nft-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-hologram": {
+    "hero": "/images/products/elem-hologram/hero.webp",
+    "card": "/images/products/elem-hologram/card.webp",
+    "intro": [
+      "/images/products/elem-hologram/intro-1.webp",
+      "/images/products/elem-hologram/intro-2.webp",
+      "/images/products/elem-hologram/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-hologram/curriculum-1-1.webp",
+        "/images/products/elem-hologram/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-hologram/curriculum-2-1.webp",
+        "/images/products/elem-hologram/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-lettering-cake": {
+    "hero": "/images/products/elem-lettering-cake/hero.webp",
+    "card": "/images/products/elem-lettering-cake/card.webp",
+    "intro": [
+      "/images/products/elem-lettering-cake/intro-1.webp",
+      "/images/products/elem-lettering-cake/intro-2.webp",
+      "/images/products/elem-lettering-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-lettering-cake/curriculum-1-1.webp",
+        "/images/products/elem-lettering-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-lettering-cake/curriculum-2-1.webp",
+        "/images/products/elem-lettering-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "elem-stage-actor": {
+    "hero": "/images/products/elem-stage-actor/hero.webp",
+    "card": "/images/products/elem-stage-actor/card.webp",
+    "intro": [
+      "/images/products/elem-stage-actor/intro-1.webp",
+      "/images/products/elem-stage-actor/intro-2.webp",
+      "/images/products/elem-stage-actor/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-stage-actor/curriculum-1-1.webp",
+        "/images/products/elem-stage-actor/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-stage-actor/curriculum-2-1.webp",
+        "/images/products/elem-stage-actor/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-choreographer": {
+    "hero": "/images/products/elem-choreographer/hero.webp",
+    "card": "/images/products/elem-choreographer/card.webp",
+    "intro": [
+      "/images/products/elem-choreographer/intro-1.webp",
+      "/images/products/elem-choreographer/intro-2.webp",
+      "/images/products/elem-choreographer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-choreographer/curriculum-1-1.webp",
+        "/images/products/elem-choreographer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-choreographer/curriculum-2-1.webp",
+        "/images/products/elem-choreographer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-florist": {
+    "hero": "/images/products/elem-florist/hero.webp",
+    "card": "/images/products/elem-florist/card.webp",
+    "intro": [
+      "/images/products/elem-florist/intro-1.webp",
+      "/images/products/elem-florist/intro-2.webp",
+      "/images/products/elem-florist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-florist/curriculum-1-1.webp",
+        "/images/products/elem-florist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-florist/curriculum-2-1.webp",
+        "/images/products/elem-florist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-musical-actor": {
+    "hero": "/images/products/elem-musical-actor/hero.webp",
+    "card": "/images/products/elem-musical-actor/card.webp",
+    "intro": [
+      "/images/products/elem-musical-actor/intro-1.webp",
+      "/images/products/elem-musical-actor/intro-2.webp",
+      "/images/products/elem-musical-actor/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-musical-actor/curriculum-1-1.webp",
+        "/images/products/elem-musical-actor/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-musical-actor/curriculum-2-1.webp",
+        "/images/products/elem-musical-actor/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-vocalist": {
+    "hero": "/images/products/elem-vocalist/hero.webp",
+    "card": "/images/products/elem-vocalist/card.webp",
+    "intro": [
+      "/images/products/elem-vocalist/intro-1.webp",
+      "/images/products/elem-vocalist/intro-2.webp",
+      "/images/products/elem-vocalist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-vocalist/curriculum-1-1.webp",
+        "/images/products/elem-vocalist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-vocalist/curriculum-2-1.webp",
+        "/images/products/elem-vocalist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-special-makeup": {
+    "hero": "/images/products/elem-special-makeup/hero.webp",
+    "card": "/images/products/elem-special-makeup/card.webp",
+    "intro": [
+      "/images/products/elem-special-makeup/intro-1.webp",
+      "/images/products/elem-special-makeup/intro-2.webp",
+      "/images/products/elem-special-makeup/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-special-makeup/curriculum-1-1.webp",
+        "/images/products/elem-special-makeup/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-special-makeup/curriculum-2-1.webp",
+        "/images/products/elem-special-makeup/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "elem-film-maker": {
+    "hero": "/images/products/elem-film-maker/hero.webp",
+    "card": "/images/products/elem-film-maker/card.webp",
+    "intro": [
+      "/images/products/elem-film-maker/intro-1.webp",
+      "/images/products/elem-film-maker/intro-2.webp",
+      "/images/products/elem-film-maker/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-film-maker/curriculum-1-1.webp",
+        "/images/products/elem-film-maker/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-film-maker/curriculum-2-1.webp",
+        "/images/products/elem-film-maker/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "elem-webtoon": {
+    "hero": "/images/products/elem-webtoon/hero.webp",
+    "card": "/images/products/elem-webtoon/card.webp",
+    "intro": [
+      "/images/products/elem-webtoon/intro-1.webp",
+      "/images/products/elem-webtoon/intro-2.webp",
+      "/images/products/elem-webtoon/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/elem-webtoon/curriculum-1-1.webp",
+        "/images/products/elem-webtoon/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/elem-webtoon/curriculum-2-1.webp",
+        "/images/products/elem-webtoon/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 2
+  },
+  "mid-3d-pen-artist": {
+    "hero": "/images/products/mid-3d-pen-artist/hero.webp",
+    "card": "/images/products/mid-3d-pen-artist/card.webp",
+    "intro": [
+      "/images/products/mid-3d-pen-artist/intro-1.webp",
+      "/images/products/mid-3d-pen-artist/intro-2.webp",
+      "/images/products/mid-3d-pen-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-3d-pen-artist/curriculum-1-1.webp",
+        "/images/products/mid-3d-pen-artist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-3d-pen-artist/curriculum-2-1.webp",
+        "/images/products/mid-3d-pen-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-ai-future-school": {
+    "hero": "/images/products/mid-ai-future-school/hero.webp",
+    "card": "/images/products/mid-ai-future-school/card.webp",
+    "intro": [
+      "/images/products/mid-ai-future-school/intro-1.webp",
+      "/images/products/mid-ai-future-school/intro-2.webp",
+      "/images/products/mid-ai-future-school/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-ai-future-school/curriculum-1-1.webp",
+        "/images/products/mid-ai-future-school/curriculum-1-2.webp",
+        "/images/products/mid-ai-future-school/curriculum-1-3.webp",
+        "/images/products/mid-ai-future-school/curriculum-1-4.webp"
+      ],
+      [
+        "/images/products/mid-ai-future-school/curriculum-2-1.webp",
+        "/images/products/mid-ai-future-school/curriculum-2-2.webp",
+        "/images/products/mid-ai-future-school/curriculum-2-3.webp",
+        "/images/products/mid-ai-future-school/curriculum-2-4.webp"
+      ]
+    ],
+    "sourceCount": 14
+  },
+  "mid-iot-developer": {
+    "hero": "/images/products/mid-iot-developer/hero.webp",
+    "card": "/images/products/mid-iot-developer/card.webp",
+    "intro": [
+      "/images/products/mid-iot-developer/intro-1.webp",
+      "/images/products/mid-iot-developer/intro-2.webp",
+      "/images/products/mid-iot-developer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-iot-developer/curriculum-1-1.webp",
+        "/images/products/mid-iot-developer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-iot-developer/curriculum-2-1.webp",
+        "/images/products/mid-iot-developer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-nft-creator": {
+    "hero": "/images/products/mid-nft-creator/hero.webp",
+    "card": "/images/products/mid-nft-creator/card.webp",
+    "intro": [
+      "/images/products/mid-nft-creator/intro-1.webp",
+      "/images/products/mid-nft-creator/intro-2.webp",
+      "/images/products/mid-nft-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-nft-creator/curriculum-1-1.webp",
+        "/images/products/mid-nft-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-nft-creator/curriculum-2-1.webp",
+        "/images/products/mid-nft-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-architect": {
+    "hero": "/images/products/mid-architect/hero.webp",
+    "card": "/images/products/mid-architect/card.webp",
+    "intro": [
+      "/images/products/mid-architect/intro-1.webp",
+      "/images/products/mid-architect/intro-2.webp",
+      "/images/products/mid-architect/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-architect/curriculum-1-1.webp",
+        "/images/products/mid-architect/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-architect/curriculum-2-1.webp",
+        "/images/products/mid-architect/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-ad-creator": {
+    "hero": "/images/products/mid-ad-creator/hero.webp",
+    "card": "/images/products/mid-ad-creator/card.webp",
+    "intro": [
+      "/images/products/mid-ad-creator/intro-1.webp",
+      "/images/products/mid-ad-creator/intro-2.webp",
+      "/images/products/mid-ad-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-ad-creator/curriculum-1-1.webp",
+        "/images/products/mid-ad-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-ad-creator/curriculum-2-1.webp",
+        "/images/products/mid-ad-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-silver-ring": {
+    "hero": "/images/products/mid-silver-ring/hero.webp",
+    "card": "/images/products/mid-silver-ring/card.webp",
+    "intro": [
+      "/images/products/mid-silver-ring/intro-1.webp",
+      "/images/products/mid-silver-ring/intro-2.webp",
+      "/images/products/mid-silver-ring/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-silver-ring/curriculum-1-1.webp",
+        "/images/products/mid-silver-ring/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-silver-ring/curriculum-2-1.webp",
+        "/images/products/mid-silver-ring/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-entrepreneurship": {
+    "hero": "/images/products/mid-entrepreneurship/hero.webp",
+    "card": "/images/products/mid-entrepreneurship/card.webp",
+    "intro": [
+      "/images/products/mid-entrepreneurship/intro-1.webp",
+      "/images/products/mid-entrepreneurship/intro-2.webp",
+      "/images/products/mid-entrepreneurship/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-entrepreneurship/curriculum-1-1.webp",
+        "/images/products/mid-entrepreneurship/curriculum-1-2.webp",
+        "/images/products/mid-entrepreneurship/curriculum-1-3.webp"
+      ],
+      [
+        "/images/products/mid-entrepreneurship/curriculum-2-1.webp",
+        "/images/products/mid-entrepreneurship/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 9
+  },
+  "mid-nail-artist": {
+    "hero": "/images/products/mid-nail-artist/hero.webp",
+    "card": "/images/products/mid-nail-artist/card.webp",
+    "intro": [
+      "/images/products/mid-nail-artist/intro-1.webp",
+      "/images/products/mid-nail-artist/intro-2.webp",
+      "/images/products/mid-nail-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-nail-artist/curriculum-1-1.webp",
+        "/images/products/mid-nail-artist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-nail-artist/curriculum-2-1.webp",
+        "/images/products/mid-nail-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 7
+  },
+  "mid-drone": {
+    "hero": "/images/products/mid-drone/hero.webp",
+    "card": "/images/products/mid-drone/card.webp",
+    "intro": [
+      "/images/products/mid-drone/intro-1.webp",
+      "/images/products/mid-drone/intro-2.webp",
+      "/images/products/mid-drone/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-drone/curriculum-1-1.webp",
+        "/images/products/mid-drone/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-drone/curriculum-2-1.webp",
+        "/images/products/mid-drone/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-resin-art": {
+    "hero": "/images/products/mid-resin-art/hero.webp",
+    "card": "/images/products/mid-resin-art/card.webp",
+    "intro": [
+      "/images/products/mid-resin-art/intro-1.webp",
+      "/images/products/mid-resin-art/intro-2.webp",
+      "/images/products/mid-resin-art/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-resin-art/curriculum-1-1.webp",
+        "/images/products/mid-resin-art/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-resin-art/curriculum-2-1.webp",
+        "/images/products/mid-resin-art/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-robot": {
+    "hero": "/images/products/mid-robot/hero.webp",
+    "card": "/images/products/mid-robot/card.webp",
+    "intro": [
+      "/images/products/mid-robot/intro-1.webp",
+      "/images/products/mid-robot/intro-2.webp",
+      "/images/products/mid-robot/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-robot/curriculum-1-1.webp",
+        "/images/products/mid-robot/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-robot/curriculum-2-1.webp",
+        "/images/products/mid-robot/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-magician": {
+    "hero": "/images/products/mid-magician/hero.webp",
+    "card": "/images/products/mid-magician/card.webp",
+    "intro": [
+      "/images/products/mid-magician/intro-1.webp",
+      "/images/products/mid-magician/intro-2.webp",
+      "/images/products/mid-magician/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-magician/curriculum-1-1.webp",
+        "/images/products/mid-magician/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-magician/curriculum-2-1.webp",
+        "/images/products/mid-magician/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-beauty": {
+    "hero": "/images/products/mid-beauty/hero.webp",
+    "card": "/images/products/mid-beauty/card.webp",
+    "intro": [
+      "/images/products/mid-beauty/intro-1.webp",
+      "/images/products/mid-beauty/intro-2.webp",
+      "/images/products/mid-beauty/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-beauty/curriculum-1-1.webp",
+        "/images/products/mid-beauty/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-beauty/curriculum-2-1.webp",
+        "/images/products/mid-beauty/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-metaverse-space-creator": {
+    "hero": "/images/products/mid-metaverse-space-creator/hero.webp",
+    "card": "/images/products/mid-metaverse-space-creator/card.webp",
+    "intro": [
+      "/images/products/mid-metaverse-space-creator/intro-1.webp",
+      "/images/products/mid-metaverse-space-creator/intro-2.webp",
+      "/images/products/mid-metaverse-space-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-metaverse-space-creator/curriculum-1-1.webp",
+        "/images/products/mid-metaverse-space-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-metaverse-space-creator/curriculum-2-1.webp",
+        "/images/products/mid-metaverse-space-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-metaverse-job-creator": {
+    "hero": "/images/products/mid-metaverse-job-creator/hero.webp",
+    "card": "/images/products/mid-metaverse-job-creator/card.webp",
+    "intro": [
+      "/images/products/mid-metaverse-job-creator/intro-1.webp",
+      "/images/products/mid-metaverse-job-creator/intro-2.webp",
+      "/images/products/mid-metaverse-job-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-metaverse-job-creator/curriculum-1-1.webp",
+        "/images/products/mid-metaverse-job-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-metaverse-job-creator/curriculum-2-1.webp",
+        "/images/products/mid-metaverse-job-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-woodwork-designer": {
+    "hero": "/images/products/mid-woodwork-designer/hero.webp",
+    "card": "/images/products/mid-woodwork-designer/card.webp",
+    "intro": [
+      "/images/products/mid-woodwork-designer/intro-1.webp",
+      "/images/products/mid-woodwork-designer/intro-2.webp",
+      "/images/products/mid-woodwork-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-woodwork-designer/curriculum-1-1.webp",
+        "/images/products/mid-woodwork-designer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-woodwork-designer/curriculum-2-1.webp",
+        "/images/products/mid-woodwork-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-stage-actor": {
+    "hero": "/images/products/mid-stage-actor/hero.webp",
+    "card": "/images/products/mid-stage-actor/card.webp",
+    "intro": [
+      "/images/products/mid-stage-actor/intro-1.webp",
+      "/images/products/mid-stage-actor/intro-2.webp",
+      "/images/products/mid-stage-actor/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-stage-actor/curriculum-1-1.webp",
+        "/images/products/mid-stage-actor/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-stage-actor/curriculum-2-1.webp",
+        "/images/products/mid-stage-actor/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 6
+  },
+  "mid-musical-actor": {
+    "hero": "/images/products/mid-musical-actor/hero.webp",
+    "card": "/images/products/mid-musical-actor/card.webp",
+    "intro": [
+      "/images/products/mid-musical-actor/intro-1.webp",
+      "/images/products/mid-musical-actor/intro-2.webp",
+      "/images/products/mid-musical-actor/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-musical-actor/curriculum-1-1.webp",
+        "/images/products/mid-musical-actor/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-musical-actor/curriculum-2-1.webp",
+        "/images/products/mid-musical-actor/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "mid-barista": {
+    "hero": "/images/products/mid-barista/hero.webp",
+    "card": "/images/products/mid-barista/card.webp",
+    "intro": [
+      "/images/products/mid-barista/intro-1.webp",
+      "/images/products/mid-barista/intro-2.webp",
+      "/images/products/mid-barista/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-barista/curriculum-1-1.webp",
+        "/images/products/mid-barista/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-barista/curriculum-2-1.webp",
+        "/images/products/mid-barista/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-forensic": {
+    "hero": "/images/products/mid-forensic/hero.webp",
+    "card": "/images/products/mid-forensic/card.webp",
+    "intro": [
+      "/images/products/mid-forensic/intro-1.webp",
+      "/images/products/mid-forensic/intro-2.webp",
+      "/images/products/mid-forensic/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-forensic/curriculum-1-1.webp",
+        "/images/products/mid-forensic/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-forensic/curriculum-2-1.webp",
+        "/images/products/mid-forensic/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 7
+  },
+  "mid-vocalist": {
+    "hero": "/images/products/mid-vocalist/hero.webp",
+    "card": "/images/products/mid-vocalist/card.webp",
+    "intro": [
+      "/images/products/mid-vocalist/intro-1.webp",
+      "/images/products/mid-vocalist/intro-2.webp",
+      "/images/products/mid-vocalist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-vocalist/curriculum-1-1.webp",
+        "/images/products/mid-vocalist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-vocalist/curriculum-2-1.webp",
+        "/images/products/mid-vocalist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 5
+  },
+  "mid-soap-maker": {
+    "hero": "/images/products/mid-soap-maker/hero.webp",
+    "card": "/images/products/mid-soap-maker/card.webp",
+    "intro": [
+      "/images/products/mid-soap-maker/intro-1.webp",
+      "/images/products/mid-soap-maker/intro-2.webp",
+      "/images/products/mid-soap-maker/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-soap-maker/curriculum-1-1.webp",
+        "/images/products/mid-soap-maker/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-soap-maker/curriculum-2-1.webp",
+        "/images/products/mid-soap-maker/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 5
+  },
+  "mid-data-scientist": {
+    "hero": "/images/products/mid-data-scientist/hero.webp",
+    "card": "/images/products/mid-data-scientist/card.webp",
+    "intro": [
+      "/images/products/mid-data-scientist/intro-1.webp",
+      "/images/products/mid-data-scientist/intro-2.webp",
+      "/images/products/mid-data-scientist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-data-scientist/curriculum-1-1.webp",
+        "/images/products/mid-data-scientist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-data-scientist/curriculum-2-1.webp",
+        "/images/products/mid-data-scientist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 6
+  },
+  "mid-biotech": {
+    "hero": "/images/products/mid-biotech/hero.webp",
+    "card": "/images/products/mid-biotech/card.webp",
+    "intro": [
+      "/images/products/mid-biotech/intro-1.webp",
+      "/images/products/mid-biotech/intro-2.webp",
+      "/images/products/mid-biotech/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-biotech/curriculum-1-1.webp",
+        "/images/products/mid-biotech/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-biotech/curriculum-2-1.webp",
+        "/images/products/mid-biotech/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-plaster-diffuser": {
+    "hero": "/images/products/mid-plaster-diffuser/hero.webp",
+    "card": "/images/products/mid-plaster-diffuser/card.webp",
+    "intro": [
+      "/images/products/mid-plaster-diffuser/intro-1.webp",
+      "/images/products/mid-plaster-diffuser/intro-2.webp",
+      "/images/products/mid-plaster-diffuser/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-plaster-diffuser/curriculum-1-1.webp",
+        "/images/products/mid-plaster-diffuser/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-plaster-diffuser/curriculum-2-1.webp",
+        "/images/products/mid-plaster-diffuser/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-chocolatier": {
+    "hero": "/images/products/mid-chocolatier/hero.webp",
+    "card": "/images/products/mid-chocolatier/card.webp",
+    "intro": [
+      "/images/products/mid-chocolatier/intro-1.webp",
+      "/images/products/mid-chocolatier/intro-2.webp",
+      "/images/products/mid-chocolatier/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-chocolatier/curriculum-1-1.webp",
+        "/images/products/mid-chocolatier/curriculum-1-2.webp",
+        "/images/products/mid-chocolatier/curriculum-1-3.webp"
+      ],
+      [
+        "/images/products/mid-chocolatier/curriculum-2-1.webp",
+        "/images/products/mid-chocolatier/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 9
+  },
+  "mid-ai": {
+    "hero": "/images/products/mid-ai/hero.webp",
+    "card": "/images/products/mid-ai/card.webp",
+    "intro": [
+      "/images/products/mid-ai/intro-1.webp",
+      "/images/products/mid-ai/intro-2.webp",
+      "/images/products/mid-ai/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-ai/curriculum-1-1.webp",
+        "/images/products/mid-ai/curriculum-1-2.webp",
+        "/images/products/mid-ai/curriculum-1-3.webp",
+        "/images/products/mid-ai/curriculum-1-4.webp"
+      ],
+      [
+        "/images/products/mid-ai/curriculum-2-1.webp",
+        "/images/products/mid-ai/curriculum-2-2.webp",
+        "/images/products/mid-ai/curriculum-2-3.webp",
+        "/images/products/mid-ai/curriculum-2-4.webp"
+      ]
+    ],
+    "sourceCount": 62
+  },
+  "mid-smartfarm": {
+    "hero": "/images/products/mid-smartfarm/hero.webp",
+    "card": "/images/products/mid-smartfarm/card.webp",
+    "intro": [
+      "/images/products/mid-smartfarm/intro-1.webp",
+      "/images/products/mid-smartfarm/intro-2.webp",
+      "/images/products/mid-smartfarm/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-smartfarm/curriculum-1-1.webp",
+        "/images/products/mid-smartfarm/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-smartfarm/curriculum-2-1.webp",
+        "/images/products/mid-smartfarm/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-flight-crew": {
+    "hero": "/images/products/mid-flight-crew/hero.webp",
+    "card": "/images/products/mid-flight-crew/card.webp",
+    "intro": [
+      "/images/products/mid-flight-crew/intro-1.webp",
+      "/images/products/mid-flight-crew/intro-2.webp",
+      "/images/products/mid-flight-crew/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-flight-crew/curriculum-1-1.webp",
+        "/images/products/mid-flight-crew/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-flight-crew/curriculum-2-1.webp",
+        "/images/products/mid-flight-crew/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 5
+  },
+  "mid-aroma-therapist": {
+    "hero": "/images/products/mid-aroma-therapist/hero.webp",
+    "card": "/images/products/mid-aroma-therapist/card.webp",
+    "intro": [
+      "/images/products/mid-aroma-therapist/intro-1.webp",
+      "/images/products/mid-aroma-therapist/intro-2.webp",
+      "/images/products/mid-aroma-therapist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-aroma-therapist/curriculum-1-1.webp",
+        "/images/products/mid-aroma-therapist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-aroma-therapist/curriculum-2-1.webp",
+        "/images/products/mid-aroma-therapist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 5
+  },
+  "mid-choreographer": {
+    "hero": "/images/products/mid-choreographer/hero.webp",
+    "card": "/images/products/mid-choreographer/card.webp",
+    "intro": [
+      "/images/products/mid-choreographer/intro-1.webp",
+      "/images/products/mid-choreographer/intro-2.webp",
+      "/images/products/mid-choreographer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-choreographer/curriculum-1-1.webp",
+        "/images/products/mid-choreographer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-choreographer/curriculum-2-1.webp",
+        "/images/products/mid-choreographer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "mid-travel-designer": {
+    "hero": "/images/products/mid-travel-designer/hero.webp",
+    "card": "/images/products/mid-travel-designer/card.webp",
+    "intro": [
+      "/images/products/mid-travel-designer/intro-1.webp",
+      "/images/products/mid-travel-designer/intro-2.webp",
+      "/images/products/mid-travel-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-travel-designer/curriculum-1-1.webp",
+        "/images/products/mid-travel-designer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-travel-designer/curriculum-2-1.webp",
+        "/images/products/mid-travel-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 6
+  },
+  "mid-youtube": {
+    "hero": "/images/products/mid-youtube/hero.webp",
+    "card": "/images/products/mid-youtube/card.webp",
+    "intro": [
+      "/images/products/mid-youtube/intro-1.webp",
+      "/images/products/mid-youtube/intro-2.webp",
+      "/images/products/mid-youtube/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-youtube/curriculum-1-1.webp",
+        "/images/products/mid-youtube/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-youtube/curriculum-2-1.webp",
+        "/images/products/mid-youtube/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-film-maker": {
+    "hero": "/images/products/mid-film-maker/hero.webp",
+    "card": "/images/products/mid-film-maker/card.webp",
+    "intro": [
+      "/images/products/mid-film-maker/intro-1.webp",
+      "/images/products/mid-film-maker/intro-2.webp",
+      "/images/products/mid-film-maker/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-film-maker/curriculum-1-1.webp",
+        "/images/products/mid-film-maker/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-film-maker/curriculum-2-1.webp",
+        "/images/products/mid-film-maker/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 6
+  },
+  "mid-wire-art": {
+    "hero": "/images/products/mid-wire-art/hero.webp",
+    "card": "/images/products/mid-wire-art/card.webp",
+    "intro": [
+      "/images/products/mid-wire-art/intro-1.webp",
+      "/images/products/mid-wire-art/intro-2.webp",
+      "/images/products/mid-wire-art/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-wire-art/curriculum-1-1.webp",
+        "/images/products/mid-wire-art/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-wire-art/curriculum-2-1.webp",
+        "/images/products/mid-wire-art/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 4
+  },
+  "mid-ceramic-garden": {
+    "hero": "/images/products/mid-ceramic-garden/hero.webp",
+    "card": "/images/products/mid-ceramic-garden/card.webp",
+    "intro": [
+      "/images/products/mid-ceramic-garden/intro-1.webp",
+      "/images/products/mid-ceramic-garden/intro-2.webp",
+      "/images/products/mid-ceramic-garden/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-ceramic-garden/curriculum-1-1.webp",
+        "/images/products/mid-ceramic-garden/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-ceramic-garden/curriculum-2-1.webp",
+        "/images/products/mid-ceramic-garden/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-topiary": {
+    "hero": "/images/products/mid-topiary/hero.webp",
+    "card": "/images/products/mid-topiary/card.webp",
+    "intro": [
+      "/images/products/mid-topiary/intro-1.webp",
+      "/images/products/mid-topiary/intro-2.webp",
+      "/images/products/mid-topiary/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-topiary/curriculum-1-1.webp",
+        "/images/products/mid-topiary/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-topiary/curriculum-2-1.webp",
+        "/images/products/mid-topiary/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-garden-therapist": {
+    "hero": "/images/products/mid-garden-therapist/hero.webp",
+    "card": "/images/products/mid-garden-therapist/card.webp",
+    "intro": [
+      "/images/products/mid-garden-therapist/intro-1.webp",
+      "/images/products/mid-garden-therapist/intro-2.webp",
+      "/images/products/mid-garden-therapist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-garden-therapist/curriculum-1-1.webp",
+        "/images/products/mid-garden-therapist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-garden-therapist/curriculum-2-1.webp",
+        "/images/products/mid-garden-therapist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 7
+  },
+  "mid-webdrama-creator": {
+    "hero": "/images/products/mid-webdrama-creator/hero.webp",
+    "card": "/images/products/mid-webdrama-creator/card.webp",
+    "intro": [
+      "/images/products/mid-webdrama-creator/intro-1.webp",
+      "/images/products/mid-webdrama-creator/intro-2.webp",
+      "/images/products/mid-webdrama-creator/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-webdrama-creator/curriculum-1-1.webp",
+        "/images/products/mid-webdrama-creator/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-webdrama-creator/curriculum-2-1.webp",
+        "/images/products/mid-webdrama-creator/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-webtoon": {
+    "hero": "/images/products/mid-webtoon/hero.webp",
+    "card": "/images/products/mid-webtoon/card.webp",
+    "intro": [
+      "/images/products/mid-webtoon/intro-1.webp",
+      "/images/products/mid-webtoon/intro-2.webp",
+      "/images/products/mid-webtoon/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-webtoon/curriculum-1-1.webp",
+        "/images/products/mid-webtoon/curriculum-1-2.webp",
+        "/images/products/mid-webtoon/curriculum-1-3.webp",
+        "/images/products/mid-webtoon/curriculum-1-4.webp"
+      ],
+      [
+        "/images/products/mid-webtoon/curriculum-2-1.webp",
+        "/images/products/mid-webtoon/curriculum-2-2.webp",
+        "/images/products/mid-webtoon/curriculum-2-3.webp"
+      ]
+    ],
+    "sourceCount": 11
+  },
+  "mid-image-consultant": {
+    "hero": "/images/products/mid-image-consultant/hero.webp",
+    "card": "/images/products/mid-image-consultant/card.webp",
+    "intro": [
+      "/images/products/mid-image-consultant/intro-1.webp",
+      "/images/products/mid-image-consultant/intro-2.webp",
+      "/images/products/mid-image-consultant/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-image-consultant/curriculum-1-1.webp",
+        "/images/products/mid-image-consultant/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-image-consultant/curriculum-2-1.webp",
+        "/images/products/mid-image-consultant/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 7
+  },
+  "mid-interior-designer": {
+    "hero": "/images/products/mid-interior-designer/hero.webp",
+    "card": "/images/products/mid-interior-designer/card.webp",
+    "intro": [
+      "/images/products/mid-interior-designer/intro-1.webp",
+      "/images/products/mid-interior-designer/intro-2.webp",
+      "/images/products/mid-interior-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-interior-designer/curriculum-1-1.webp",
+        "/images/products/mid-interior-designer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-interior-designer/curriculum-2-1.webp",
+        "/images/products/mid-interior-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-autonomous-driving": {
+    "hero": "/images/products/mid-autonomous-driving/hero.webp",
+    "card": "/images/products/mid-autonomous-driving/card.webp",
+    "intro": [
+      "/images/products/mid-autonomous-driving/intro-1.webp",
+      "/images/products/mid-autonomous-driving/intro-2.webp",
+      "/images/products/mid-autonomous-driving/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-autonomous-driving/curriculum-1-1.webp",
+        "/images/products/mid-autonomous-driving/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-autonomous-driving/curriculum-2-1.webp",
+        "/images/products/mid-autonomous-driving/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-patissier": {
+    "hero": "/images/products/mid-patissier/hero.webp",
+    "card": "/images/products/mid-patissier/card.webp",
+    "intro": [
+      "/images/products/mid-patissier/intro-1.webp",
+      "/images/products/mid-patissier/intro-2.webp",
+      "/images/products/mid-patissier/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-patissier/curriculum-1-1.webp",
+        "/images/products/mid-patissier/curriculum-1-2.webp",
+        "/images/products/mid-patissier/curriculum-1-3.webp"
+      ],
+      [
+        "/images/products/mid-patissier/curriculum-2-1.webp",
+        "/images/products/mid-patissier/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 9
+  },
+  "mid-dubai-cookie": {
+    "hero": "/images/products/mid-dubai-cookie/hero.webp",
+    "card": "/images/products/mid-dubai-cookie/card.webp",
+    "intro": [
+      "/images/products/mid-dubai-cookie/intro-1.webp",
+      "/images/products/mid-dubai-cookie/intro-2.webp",
+      "/images/products/mid-dubai-cookie/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-dubai-cookie/curriculum-1-1.webp",
+        "/images/products/mid-dubai-cookie/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-dubai-cookie/curriculum-2-1.webp",
+        "/images/products/mid-dubai-cookie/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-muffin-cake": {
+    "hero": "/images/products/mid-muffin-cake/hero.webp",
+    "card": "/images/products/mid-muffin-cake/card.webp",
+    "intro": [
+      "/images/products/mid-muffin-cake/intro-1.webp",
+      "/images/products/mid-muffin-cake/intro-2.webp",
+      "/images/products/mid-muffin-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-muffin-cake/curriculum-1-1.webp",
+        "/images/products/mid-muffin-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-muffin-cake/curriculum-2-1.webp",
+        "/images/products/mid-muffin-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-bottle-cake": {
+    "hero": "/images/products/mid-bottle-cake/hero.webp",
+    "card": "/images/products/mid-bottle-cake/card.webp",
+    "intro": [
+      "/images/products/mid-bottle-cake/intro-1.webp",
+      "/images/products/mid-bottle-cake/intro-2.webp",
+      "/images/products/mid-bottle-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-bottle-cake/curriculum-1-1.webp",
+        "/images/products/mid-bottle-cake/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-bottle-cake/curriculum-2-1.webp",
+        "/images/products/mid-bottle-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-curd-jam": {
+    "hero": "/images/products/mid-curd-jam/hero.webp",
+    "card": "/images/products/mid-curd-jam/card.webp",
+    "intro": [
+      "/images/products/mid-curd-jam/intro-1.webp",
+      "/images/products/mid-curd-jam/intro-2.webp",
+      "/images/products/mid-curd-jam/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-curd-jam/curriculum-1-1.webp",
+        "/images/products/mid-curd-jam/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-curd-jam/curriculum-2-1.webp",
+        "/images/products/mid-curd-jam/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-pudding": {
+    "hero": "/images/products/mid-pudding/hero.webp",
+    "card": "/images/products/mid-pudding/card.webp",
+    "intro": [
+      "/images/products/mid-pudding/intro-1.webp",
+      "/images/products/mid-pudding/intro-2.webp",
+      "/images/products/mid-pudding/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-pudding/curriculum-1-1.webp",
+        "/images/products/mid-pudding/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-pudding/curriculum-2-1.webp",
+        "/images/products/mid-pudding/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 3
+  },
+  "mid-zepeto": {
+    "hero": "/images/products/mid-zepeto/hero.webp",
+    "card": "/images/products/mid-zepeto/card.webp",
+    "intro": [
+      "/images/products/mid-zepeto/intro-1.webp",
+      "/images/products/mid-zepeto/intro-2.webp",
+      "/images/products/mid-zepeto/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-zepeto/curriculum-1-1.webp",
+        "/images/products/mid-zepeto/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-zepeto/curriculum-2-1.webp",
+        "/images/products/mid-zepeto/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-perfumer": {
+    "hero": "/images/products/mid-perfumer/hero.webp",
+    "card": "/images/products/mid-perfumer/card.webp",
+    "intro": [
+      "/images/products/mid-perfumer/intro-1.webp",
+      "/images/products/mid-perfumer/intro-2.webp",
+      "/images/products/mid-perfumer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-perfumer/curriculum-1-1.webp",
+        "/images/products/mid-perfumer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-perfumer/curriculum-2-1.webp",
+        "/images/products/mid-perfumer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-special-makeup": {
+    "hero": "/images/products/mid-special-makeup/hero.webp",
+    "card": "/images/products/mid-special-makeup/card.webp",
+    "intro": [
+      "/images/products/mid-special-makeup/intro-1.webp",
+      "/images/products/mid-special-makeup/intro-2.webp",
+      "/images/products/mid-special-makeup/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-special-makeup/curriculum-1-1.webp",
+        "/images/products/mid-special-makeup/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-special-makeup/curriculum-2-1.webp",
+        "/images/products/mid-special-makeup/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-popsicle-cake": {
+    "hero": "/images/products/mid-popsicle-cake/hero.webp",
+    "card": "/images/products/mid-popsicle-cake/card.webp",
+    "intro": [
+      "/images/products/mid-popsicle-cake/intro-1.webp",
+      "/images/products/mid-popsicle-cake/intro-2.webp",
+      "/images/products/mid-popsicle-cake/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-popsicle-cake/curriculum-1-1.webp",
+        "/images/products/mid-popsicle-cake/curriculum-1-2.webp",
+        "/images/products/mid-popsicle-cake/curriculum-1-3.webp"
+      ],
+      [
+        "/images/products/mid-popsicle-cake/curriculum-2-1.webp",
+        "/images/products/mid-popsicle-cake/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 9
+  },
+  "mid-fashion-designer": {
+    "hero": "/images/products/mid-fashion-designer/hero.webp",
+    "card": "/images/products/mid-fashion-designer/card.webp",
+    "intro": [
+      "/images/products/mid-fashion-designer/intro-1.webp",
+      "/images/products/mid-fashion-designer/intro-2.webp",
+      "/images/products/mid-fashion-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-fashion-designer/curriculum-1-1.webp",
+        "/images/products/mid-fashion-designer/curriculum-1-2.webp",
+        "/images/products/mid-fashion-designer/curriculum-1-3.webp"
+      ],
+      [
+        "/images/products/mid-fashion-designer/curriculum-2-1.webp",
+        "/images/products/mid-fashion-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 9
+  },
+  "mid-photographer": {
+    "hero": "/images/products/mid-photographer/hero.webp",
+    "card": "/images/products/mid-photographer/card.webp",
+    "intro": [
+      "/images/products/mid-photographer/intro-1.webp",
+      "/images/products/mid-photographer/intro-2.webp",
+      "/images/products/mid-photographer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-photographer/curriculum-1-1.webp",
+        "/images/products/mid-photographer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-photographer/curriculum-2-1.webp",
+        "/images/products/mid-photographer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-florist": {
+    "hero": "/images/products/mid-florist/hero.webp",
+    "card": "/images/products/mid-florist/card.webp",
+    "intro": [
+      "/images/products/mid-florist/intro-1.webp",
+      "/images/products/mid-florist/intro-2.webp",
+      "/images/products/mid-florist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-florist/curriculum-1-1.webp",
+        "/images/products/mid-florist/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-florist/curriculum-2-1.webp",
+        "/images/products/mid-florist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  },
+  "mid-hair-designer": {
+    "hero": "/images/products/mid-hair-designer/hero.webp",
+    "card": "/images/products/mid-hair-designer/card.webp",
+    "intro": [
+      "/images/products/mid-hair-designer/intro-1.webp",
+      "/images/products/mid-hair-designer/intro-2.webp",
+      "/images/products/mid-hair-designer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-hair-designer/curriculum-1-1.webp",
+        "/images/products/mid-hair-designer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-hair-designer/curriculum-2-1.webp",
+        "/images/products/mid-hair-designer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 6
+  },
+  "mid-healthcare": {
+    "hero": "/images/products/mid-healthcare/hero.webp",
+    "card": "/images/products/mid-healthcare/card.webp",
+    "intro": [
+      "/images/products/mid-healthcare/intro-1.webp",
+      "/images/products/mid-healthcare/intro-2.webp",
+      "/images/products/mid-healthcare/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-healthcare/curriculum-1-1.webp",
+        "/images/products/mid-healthcare/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-healthcare/curriculum-2-1.webp",
+        "/images/products/mid-healthcare/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 6
+  },
+  "mid-wagashi-artist": {
+    "hero": "/images/products/mid-wagashi-artist/hero.webp",
+    "card": "/images/products/mid-wagashi-artist/card.webp",
+    "intro": [
+      "/images/products/mid-wagashi-artist/intro-1.webp",
+      "/images/products/mid-wagashi-artist/intro-2.webp",
+      "/images/products/mid-wagashi-artist/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-wagashi-artist/curriculum-1-1.webp",
+        "/images/products/mid-wagashi-artist/curriculum-1-2.webp",
+        "/images/products/mid-wagashi-artist/curriculum-1-3.webp"
+      ],
+      [
+        "/images/products/mid-wagashi-artist/curriculum-2-1.webp",
+        "/images/products/mid-wagashi-artist/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 9
+  },
+  "mid-cosmetic-engineer": {
+    "hero": "/images/products/mid-cosmetic-engineer/hero.webp",
+    "card": "/images/products/mid-cosmetic-engineer/card.webp",
+    "intro": [
+      "/images/products/mid-cosmetic-engineer/intro-1.webp",
+      "/images/products/mid-cosmetic-engineer/intro-2.webp",
+      "/images/products/mid-cosmetic-engineer/intro-3.webp"
+    ],
+    "curriculum": [
+      [
+        "/images/products/mid-cosmetic-engineer/curriculum-1-1.webp",
+        "/images/products/mid-cosmetic-engineer/curriculum-1-2.webp"
+      ],
+      [
+        "/images/products/mid-cosmetic-engineer/curriculum-2-1.webp",
+        "/images/products/mid-cosmetic-engineer/curriculum-2-2.webp"
+      ]
+    ],
+    "sourceCount": 8
+  }
+}
