@@ -24,7 +24,7 @@ const ONLY = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
 const SIZES = {
   hero: { w: 1920, h: 1080 },
   card: { w: 640, h: 480 },
-  intro: { w: 800, h: 600 },
+  intro: { w: 800, h: 500 }, // ClassIntro 박스가 16:10
   curriculum: { w: 800, h: 600 },
 };
 const QUALITY = 78;
@@ -117,9 +117,18 @@ async function loadInput(abs) {
   return sharp(abs, { limitInputPixels: false });
 }
 
+/**
+ * 잘라내지 않고 원본 전체를 담는다. 비율이 안 맞아 생기는 여백은
+ * 같은 사진을 확대·블러 처리한 배경으로 채운다 (세로 사진도 위아래가 잘리지 않음).
+ */
 async function convert(src, dest, size) {
-  const img = await loadInput(src);
-  await img.rotate().resize(size.w, size.h, { fit: "cover", position: "attention" }).webp({ quality: QUALITY }).toFile(dest);
+  const base = (await loadInput(src)).rotate();
+  const rotated = await base.toBuffer();
+  const [bg, fg] = await Promise.all([
+    sharp(rotated, { limitInputPixels: false }).resize(size.w, size.h, { fit: "cover" }).blur(28).modulate({ brightness: 0.75 }).toBuffer(),
+    sharp(rotated, { limitInputPixels: false }).resize(size.w, size.h, { fit: "inside", withoutEnlargement: false }).toBuffer(),
+  ]);
+  await sharp(bg).composite([{ input: fg, gravity: "centre" }]).webp({ quality: QUALITY }).toFile(dest);
   return fs.statSync(dest).size;
 }
 
