@@ -24,7 +24,8 @@ export function ProductHero({ course }: ProductHeroProps) {
   const isDark = heroTheme === "cinematic-dark";
   const headline = heroHeadline ?? title;
   const subcopy = heroSubcopy ?? course.subtitle;
-  const category = (heroChips?.length ? heroChips : tags)[0] ?? "";
+  // 상단 칩: 학년 대신 카테고리(태그 3번째) 표시
+  const category = tags[2] ?? (heroChips?.length ? heroChips : tags)[0] ?? "";
 
   const highlights = programHighlights ?? [
     { label: "대상 학년", value: `${meta.level}` },

@@ -73,11 +73,6 @@ const midCosmeticEngineer: CourseDetail = {
   },
   "programHighlights": [
     {
-      "label": "대상 학년",
-      "value": "중학교 1~3학년",
-      "icon": "users"
-    },
-    {
       "label": "운영 차시",
       "value": "2차시 (90분)",
       "icon": "book"
@@ -91,6 +86,11 @@ const midCosmeticEngineer: CourseDetail = {
       "label": "재료비",
       "value": "8,000원",
       "icon": "clock"
+    },
+    {
+      "label": "수업 형태",
+      "value": "팀 프로젝트 · 발표",
+      "icon": "users"
     }
   ],
   "targetAudience": [

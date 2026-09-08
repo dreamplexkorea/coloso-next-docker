@@ -72,11 +72,6 @@ const elemGlassCup: CourseDetail = {
   },
   "programHighlights": [
     {
-      "label": "대상 학년",
-      "value": "초등학교 전 학년",
-      "icon": "users"
-    },
-    {
       "label": "운영 차시",
       "value": "2차시 (90분)",
       "icon": "book"
@@ -90,6 +85,11 @@ const elemGlassCup: CourseDetail = {
       "label": "재료비",
       "value": "13,000원",
       "icon": "clock"
+    },
+    {
+      "label": "수업 형태",
+      "value": "개인 실습 · 작품 완성",
+      "icon": "users"
     }
   ],
   "targetAudience": [

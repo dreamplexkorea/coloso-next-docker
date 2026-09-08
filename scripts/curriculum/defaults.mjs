@@ -79,10 +79,10 @@ export function buildCourseDetail(d, m, photos) {
     meta: { level: LEVEL_META[level], totalLessons: 2, totalDuration: "90분", language: "한국어", hasResources: true },
     price: { original: 0, discounted: 0, currency: "원" },
     programHighlights: [
-      { label: "대상 학년", value: targetGrade, icon: "users" },
       { label: "운영 차시", value: "2차시 (90분)", icon: "book" },
       { label: "운영 방식", value: "학교 방문형", icon: "school" },
       { label: "재료비", value: fee, icon: "clock" },
+      { label: "수업 형태", value: level === "mid" ? "팀 프로젝트 · 발표" : "개인 실습 · 작품 완성", icon: "users" },
     ],
     targetAudience: [
       {
