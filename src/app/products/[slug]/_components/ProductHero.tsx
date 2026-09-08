@@ -1,144 +1,118 @@
 import Image from "next/image";
 import type { CourseDetail } from "@/lib/types";
+import { SchoolIcon, ClockIcon, BookOutlineIcon } from "@/components/icons";
 
 interface ProductHeroProps {
   course: CourseDetail;
 }
 
-/** 상세페이지 히어로 — 드림플렉스 브랜드 컬러 + 콜소 레이아웃 */
-export function ProductHero({ course }: ProductHeroProps) {
-  const {
-    title,
-    heroImageSrc,
-    heroHeadline,
-    heroSubcopy,
-    heroChips,
-    heroProofStats,
-    heroTheme,
-    tags,
-    meta,
-    instructor,
-    programHighlights,
-  } = course;
+const DARK = "#0F1E2E";
 
-  const isDark = heroTheme === "cinematic-dark";
+/**
+ * 상세페이지 히어로 — 콜로소 상세페이지(catalog-cover) 레이아웃, 견적 CTA 없음
+ * 1) 전폭 커버 사진(잘라내지 않고 선명하게, 아래로 페이드)
+ * 2) 중앙 정렬 캡션: 레벨 › 카테고리, 제목, 설명, 강사, 아이콘 3개, 태그 칩
+ * 3) 원래 템플릿의 정보 스트립 4칸 + 신뢰지표
+ */
+export function ProductHero({ course }: ProductHeroProps) {
+  const { title, heroImageSrc, heroHeadline, heroSubcopy, heroChips, heroProofStats, tags, meta, instructor, programHighlights } = course;
+
   const headline = heroHeadline ?? title;
   const subcopy = heroSubcopy ?? course.subtitle;
-  // 상단 칩: 학년 대신 카테고리(태그 3번째) 표시
-  const category = tags[2] ?? (heroChips?.length ? heroChips : tags)[0] ?? "";
+  const level = tags.includes("초등") ? "초등 진로체험" : "중등 진로체험";
+  const category = tags[2] ?? "";
+  // 칩에서 학년 표기는 제외
+  const chips = (heroChips ?? tags).filter((c) => !/학년/.test(c)).slice(0, 4);
 
-  const highlights = programHighlights ?? [
-    { label: "대상 학년", value: `${meta.level}` },
-    { label: "총 차시", value: `${meta.totalLessons}차시` },
-    { label: "소요 시간", value: meta.totalDuration },
-    { label: "강의 언어", value: meta.language },
+  const highlights = (programHighlights ?? []).filter((h) => h.label !== "대상 학년");
+  const find = (label: string) => highlights.find((h) => h.label === label)?.value;
+  const features = [
+    { icon: <ClockIcon width={20} height={20} />, label: find("운영 차시") ?? `${meta.totalLessons}차시 (${meta.totalDuration})` },
+    { icon: <SchoolIcon width={20} height={20} />, label: find("운영 방식") ?? "학교 방문형" },
+    { icon: <BookOutlineIcon width={20} height={20} />, label: find("수업 형태") ?? "실습 중심" },
   ];
 
   return (
-    <div className={`product-hero-container ${isDark ? "bg-[#0F1E2E]" : "bg-white"}`}>
-      {/* 히어로 이미지 영역 */}
-      <section
-        className={`product-hero relative flex w-full flex-col justify-end overflow-hidden px-[16px] pb-[60px] pt-[100px] sm:px-[24px] lg:h-[680px] lg:px-[32px] lg:pb-[80px] lg:pt-[120px] ${
-          isDark ? "text-white" : "text-[#0F1E2E]"
-        }`}
-      >
-        {/* 1. 배경 이미지 (Z-0) — 콜로소식: 사진을 잘라내지 않고 선명하게 표시, 아래로 페이드 */}
-        {heroImageSrc && (
-          <div className="absolute inset-0 z-0 overflow-hidden">
-            <Image src={heroImageSrc} alt="" fill aria-hidden className="scale-110 object-cover opacity-50 blur-2xl" sizes="100vw" />
-            <div className="absolute inset-0 mx-auto max-w-[1440px]">
-              <Image src={heroImageSrc} alt={headline} fill priority className="object-contain" sizes="100vw" />
-            </div>
-            {/* 글자 가독성용 좌→우 오버레이 (원래 템플릿의 오버레이를 약하게) */}
-            {isDark && <div className="absolute inset-0 bg-gradient-to-r from-[#0F1E2E]/75 via-[#0F1E2E]/35 to-transparent" />}
-            <div
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-[70%]"
-              style={{
-                background: isDark
-                  ? "linear-gradient(to top, #0F1E2E 0%, #0F1E2E 25%, #0F1E2Ed9 50%, #0F1E2E00 100%)"
-                  : "linear-gradient(to top, #FFFFFF 0%, #FFFFFF 25%, #FFFFFFd9 50%, #FFFFFF00 100%)",
-              }}
-            />
-          </div>
-        )}
-
-        {/* 2. 콘텐츠 영역 (Z-20) */}
-        <div className="relative z-20 mx-auto flex w-full max-w-[1120px] flex-col items-start">
-          <div className="max-w-[720px] text-left">
-            {category && (
-              <p
-                className={`mb-[16px] inline-block rounded-full border px-[12px] py-[4px] text-[1.2rem] font-bold uppercase tracking-[0.1em] ${
-                  isDark ? "border-[#4AADE6]/40 text-[#4AADE6]" : "border-slate-200 text-[#2B6B9A]"
-                }`}
-              >
-                {category}
-              </p>
-            )}
-
-            <h1
-              className="product-hero-title mb-[20px] text-[3.2rem] font-black leading-[1.1] tracking-[-0.03em] sm:text-[4.8rem] lg:text-[6.4rem]"
-            >
-              {headline}
-            </h1>
-
-            <p
-              className={`hero-text-subcopy mb-[32px] text-[1.6rem] font-medium leading-[1.6] opacity-90 sm:text-[1.8rem] lg:text-[2.0rem] ${
-                isDark ? "text-slate-300" : "text-slate-600"
-              }`}
-            >
-              {subcopy}
-            </p>
-
-            <div className="flex items-center gap-[16px]">
-              <div className={`h-[48px] w-[2px] ${isDark ? "bg-[#4AADE6]" : "bg-[#2B6B9A]"}`} />
-              <div className="flex flex-col">
-                <span className={`text-[1.4rem] font-bold ${isDark ? "text-white" : "text-[#0F1E2E]"}`}>
-                  {instructor.name}
-                </span>
-                <span className={`text-[1.2rem] opacity-70 ${isDark ? "text-slate-400" : "text-slate-500"}`}>
-                  {instructor.role}
-                </span>
+    <div className="product-hero-container text-white" style={{ backgroundColor: DARK }}>
+      <section className="product-hero relative">
+        {/* 1. 커버 사진 */}
+        <div className="relative h-[280px] w-full overflow-hidden sm:h-[400px] lg:h-[540px]">
+          {heroImageSrc && (
+            <>
+              <Image src={heroImageSrc} alt="" fill aria-hidden className="z-0 scale-110 object-cover opacity-50 blur-2xl" sizes="100vw" />
+              <div className="absolute inset-0 z-[1] mx-auto max-w-[1440px]">
+                <Image src={heroImageSrc} alt={headline} fill priority className="object-contain" sizes="100vw" />
               </div>
-            </div>
-          </div>
+            </>
+          )}
+          <div
+            className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[70%]"
+            style={{ background: `linear-gradient(to top, ${DARK} 0%, ${DARK} 22%, ${DARK}d9 50%, ${DARK}00 100%)` }}
+          />
+        </div>
+
+        {/* 2. 중앙 캡션 */}
+        <div className="relative z-10 mx-auto -mt-[110px] flex w-full max-w-[880px] flex-col items-center px-[16px] text-center sm:-mt-[150px] lg:-mt-[190px]">
+          <p className="mb-[14px] flex items-center gap-[8px] text-[1.3rem] font-medium text-white/60">
+            <span>{level}</span>
+            <span aria-hidden>›</span>
+            <span>{category || title}</span>
+          </p>
+          <h1 className="product-hero-title mb-[14px] text-[2.6rem] font-bold leading-[1.3] tracking-[-0.02em] sm:text-[3.4rem] lg:text-[4.0rem]">
+            {headline}
+          </h1>
+          <p className="mb-[20px] max-w-[720px] text-[1.4rem] leading-[1.7] text-white/75 sm:text-[1.6rem]">{subcopy}</p>
+          <p className="mb-[32px] text-[1.5rem] font-semibold">
+            <span className="text-white/60">{title}</span>
+            <span className="mx-[10px] text-white/30">|</span>
+            {instructor.name}
+          </p>
+
+          <ul className="mb-[24px] flex items-start justify-center gap-[28px] sm:gap-[44px]">
+            {features.map((f) => (
+              <li key={f.label} className="flex w-[104px] flex-col items-center gap-[10px]">
+                <span className="flex h-[48px] w-[48px] items-center justify-center rounded-full bg-white/10 text-white">{f.icon}</span>
+                <span className="text-[1.2rem] font-semibold leading-[1.3] text-white/85">{f.label}</span>
+              </li>
+            ))}
+          </ul>
+
+          {chips.length > 0 && (
+            <ul className="flex flex-wrap justify-center gap-[6px]">
+              {chips.map((c) => (
+                <li key={c} className="rounded-[4px] bg-white/12 px-[10px] py-[5px] text-[1.2rem] font-semibold text-white/90">
+                  {c}
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </section>
 
-      {/* 3. 인포 스트립 (Z-20) — 드림플렉스 브랜드 포인트 */}
-      <div className={`relative z-30 mx-auto -mt-[40px] w-full max-w-[1120px] px-[16px] sm:px-[24px] lg:px-[32px]`}>
-        <div className={`grid grid-cols-1 gap-0 overflow-hidden rounded-[16px] border shadow-2xl sm:grid-cols-4 ${
-          isDark ? "border-white/10 bg-[#1A2A3A]" : "border-slate-200 bg-white"
-        }`}>
-          {highlights.map((item, idx) => (
-            <div
-              key={item.label}
-              className={`flex flex-col items-start gap-[4px] p-[24px] ${
-                idx < highlights.length - 1 ? (isDark ? "border-b border-white/5 sm:border-b-0 sm:border-r" : "border-b border-slate-100 sm:border-b-0 sm:border-r") : ""
-              }`}
-            >
-              <span className={`text-[1.1rem] font-bold uppercase tracking-[0.05em] ${isDark ? "text-[#4AADE6]" : "text-[#2B6B9A]"}`}>
-                {item.label}
-              </span>
-              <span className={`text-[1.8rem] font-extrabold ${isDark ? "text-white" : "text-[#0F1E2E]"}`}>
-                {item.value}
-              </span>
-            </div>
-          ))}
-        </div>
+      {/* 3. 원래 템플릿: 정보 스트립 + 신뢰지표 */}
+      <div className="relative z-30 mx-auto mt-[48px] w-full max-w-[1120px] px-[16px] pb-[48px] sm:px-[24px] lg:px-[32px]">
+        {highlights.length > 0 && (
+          <div className="grid grid-cols-1 gap-0 overflow-hidden rounded-[16px] border border-white/10 bg-[#1A2A3A] shadow-2xl sm:grid-cols-4">
+            {highlights.map((item, idx) => (
+              <div
+                key={item.label}
+                className={`flex flex-col items-start gap-[4px] p-[24px] ${
+                  idx < highlights.length - 1 ? "border-b border-white/5 sm:border-b-0 sm:border-r" : ""
+                }`}
+              >
+                <span className="text-[1.1rem] font-bold uppercase tracking-[0.05em] text-[#4AADE6]">{item.label}</span>
+                <span className="text-[1.8rem] font-extrabold text-white">{item.value}</span>
+              </div>
+            ))}
+          </div>
+        )}
 
-        {/* 4. 신뢰지표 (Proof Stats) */}
         {heroProofStats && heroProofStats.length > 0 && (
-          <div className={`mt-[24px] flex flex-wrap items-center justify-center gap-x-[40px] gap-y-[16px] rounded-[12px] py-[16px] ${
-            isDark ? "bg-[#2B6B9A]/10" : "bg-[#F6F8FB]"
-          }`}>
+          <div className="mt-[24px] flex flex-wrap items-center justify-center gap-x-[40px] gap-y-[16px] rounded-[12px] bg-[#2B6B9A]/10 py-[16px]">
             {heroProofStats.map((stat) => (
               <div key={stat.label} className="flex items-baseline gap-[8px]">
-                <span className={`text-[1.2rem] font-medium ${isDark ? "text-slate-400" : "text-slate-500"}`}>
-                  {stat.label}
-                </span>
-                <span className={`text-[2.0rem] font-black tracking-tight ${isDark ? "text-[#4AADE6]" : "text-[#2B6B9A]"}`}>
-                  {stat.value}
-                </span>
+                <span className="text-[1.2rem] font-medium text-slate-400">{stat.label}</span>
+                <span className="text-[2.0rem] font-black tracking-tight text-[#4AADE6]">{stat.value}</span>
               </div>
             ))}
           </div>
